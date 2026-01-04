@@ -1,0 +1,8 @@
+Wojciech Grabias
+https://github.com/dxzielinski/snars-competition
+D1-K=2.csv, 0.003178
+D1-UNC.csv, 0.006863
+D2-K=7.csv, 0.024629
+D2-UNC.csv, 0.005321
+D3-K=12.csv, 0.079164
+D3-UNC.csv, 0.003529
